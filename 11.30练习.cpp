@@ -49,5 +49,6 @@ int main(){
     for(int i = 0;i<n;i++){
         cin>>a[i];
     }
-    cout<<fixed<<setprecision(1)<<average(a[],n)
+    cout<<fixed<<setprecision(1)<<average(a[],n)<<endl;
+    
 }
