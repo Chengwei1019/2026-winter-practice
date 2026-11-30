@@ -38,4 +38,11 @@ int findMax(int a[],int n){
             findMax = a[i];
         }
     }
+    return findMax;
+}
+
+int main(){
+    int n;
+    int a[] 
+    cin>>n
 }
