@@ -7,39 +7,34 @@
 一行一个整数 N（0 ≤ N ≤ 10^18）。
 输出描述
 输出 2 行：第 1 行是 N 的各位数字之和，第 2 行是 N 的二进制表示（N = 0 时输出 0）*/
-#include<iostream>
+#include <iostream>
 using namespace std;
 
 int A1(long long N){
-    int temp;
     int sum = 0;
-    while(N/10 != 0){
-        int temp = N % 10;
-        sum += temp; 
-        N = N / 10;
+    while (N / 10 != 0) {
+        sum += N % 10;
+        N /= 10;
     }
-    sum = sum + N;
+    sum += N;
     return sum;
 }
 
 void A2(long long N){
-
-    if (N == 0) { cout << 0 << endl; return; }   // 0 单独处理，否则什么都不输出
-    int bits[32], k = 0;
+    if (N == 0) { cout << 0 << endl; return; }
+    int bits[64], k = 0;
     while (N > 0) {
-        bits[k++] = N % 2;                       // 取最低位存起来
+        bits[k++] = N % 2;
         N /= 2;
     }
-    while (k > 0) cout << bits[--k];             // 倒序输出
+    while (k > 0) cout << bits[--k];
     cout << endl;
 }
 
-
 int main(){
     long long N;
-    cin>>N;
-    cout<<A1(N)<<endl;
-    cout<<A2(N);
-
+    cin >> N;
+    cout << A1(N) << endl;
+    A2(N);
     return 0;
 }
