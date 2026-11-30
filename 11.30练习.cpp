@@ -28,4 +28,7 @@ int countpass(int a[],int n){
             countpass++;
         }
     }
+    return countpass;
 }
+
+int findMax(int a[])
