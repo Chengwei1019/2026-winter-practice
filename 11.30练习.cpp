@@ -22,5 +22,7 @@ double average(int a[],int n){
 
 int countpass(int a[],int n){
     int countpass = 0;
-    for
+    for(int i = 0;i<n;i++){
+        if()
+    }
 }
