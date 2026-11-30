@@ -31,4 +31,9 @@ int countpass(int a[],int n){
     return countpass;
 }
 
-int findMax(int a[])
+int findMax(int a[],int n){
+    int findMax = a[0];
+    for(int i = 1;i<n;i++){
+        
+    }
+}
