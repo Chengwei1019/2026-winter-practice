@@ -50,5 +50,6 @@ int main(){
         cin>>a[i];
     }
     cout<<fixed<<setprecision(1)<<average(a[],n)<<endl;
+    
 
 }
