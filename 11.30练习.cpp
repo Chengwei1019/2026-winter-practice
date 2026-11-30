@@ -49,10 +49,10 @@ int main(){
     for(int i = 0;i<n;i++){
         cin>>a[i];
     }
-    cout<<fixed<<setprecision(1)<<average(a[],n)<<endl;
+    cout<<fixed<<setprecision(1)<<average(a,n)<<endl;
     cout.unsetf(ios::fixed);
     cout << setprecision(6);
-    cout<<countpass(a[],n)<<endl;
-    cout<<findMax(a[],n);
+    cout<<countpass(a,n)<<endl;
+    cout<<findMax(a,n);
     return 0;
 }
