@@ -17,5 +17,7 @@ double average(int a[],int n){
         total += a[i];
     }
     double average;
-    average = 
+    average = total / n;
 }
+
+int countpass()
