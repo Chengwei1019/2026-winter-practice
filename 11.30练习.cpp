@@ -18,11 +18,14 @@ double average(int a[],int n){
     }
     double average;
     average = total / n;
+    return average;
 }
 
 int countpass(int a[],int n){
     int countpass = 0;
     for(int i = 0;i<n;i++){
-        if()
+        if(a[i] >= 60){
+            countpass++;
+        }
     }
 }
