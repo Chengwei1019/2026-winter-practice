@@ -37,5 +37,6 @@ int A2(long long N){
 int main(){
     long long N;
     cin>>N;
-    A1(N)
+    cout<<A1(N)<<endl;
+    cout<<A2(N);
 }
