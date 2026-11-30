@@ -54,5 +54,5 @@ int main(){
     cout << setprecision(6);
     cout<<countpass(a[],n)<<endl;
     cout<<findMax(a[],n);
-
+    return 0;
 }
