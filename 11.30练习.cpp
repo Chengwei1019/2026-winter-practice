@@ -46,6 +46,7 @@ int main(){
     int a[100] = {};
     cin>>n;
     for(int i = 0;i<n;i++){
-        cin>>
+        cin>>a[i];
     }
+    cout<<fixed<<set
 }
