@@ -52,6 +52,7 @@ int main(){
     cout<<fixed<<setprecision(1)<<average(a[],n)<<endl;
     cout.unsetf(ios::fixed);
     cout << setprecision(6);
-    cout<<countpass(a[])
+    cout<<countpass(a[],n)<<endl;
+    cout<<findMax(a[],n);
 
 }
