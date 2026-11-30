@@ -22,16 +22,18 @@ int A1(long long N){
     return sum;
 }
 
-int A2(long long N){
-    int T;
-    if(N == 0){
-        T = 0;
+void A2(long long N){
+
+    if (n == 0) { cout << 0 << endl; return; }   // 0 单独处理，否则什么都不输出
+    int bits[32], k = 0;
+    while (n > 0) {
+        bits[k++] = n % 2;                       // 取最低位存起来
+        n /= 2;
     }
-    if(T != 0){
-        for(int i = 1;i != 0;i++){
-            N = N / 2
-        }
-    }   
+    while (k > 0) cout << bits[--k];             // 倒序输出
+    cout << endl;
+}
+
 }
 
 int main(){
