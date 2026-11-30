@@ -18,7 +18,7 @@ int A1(long long N){
         sum += temp; 
         N = N / 10;
     }
-    temp = 
+    sum = sum + N;
     return sum;
 }
 
@@ -32,4 +32,8 @@ int A2(long long N){
             N = N / 2
         }
     }   
+}
+
+int main(){
+    
 }
