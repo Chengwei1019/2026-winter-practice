@@ -18,6 +18,7 @@ int A1(long long N){
         sum += temp; 
         N = N / 10;
     }
+    temp = 
     return sum;
 }
 
