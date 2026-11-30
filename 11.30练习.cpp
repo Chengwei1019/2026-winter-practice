@@ -43,6 +43,7 @@ int findMax(int a[],int n){
 
 int main(){
     int n;
-    int a[] 
-    cin>>n
+    int a[100] = {};
+    cin>>n;
+    
 }
