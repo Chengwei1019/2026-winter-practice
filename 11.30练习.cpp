@@ -11,4 +11,6 @@
 #include<iostream>
 using namespace std;
 
-double
+double average(int a[],int n){
+    
+}
