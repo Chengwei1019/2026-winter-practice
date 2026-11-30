@@ -8,5 +8,7 @@
 2. 写函数 `int countPass(int a[], int n)`，返回及格人数
 3. 写函数 `int findMax(int a[], int n)`，返回最高分
 4. 在 `main` 里读入数据，调用这三个函数，按格式输出*/
-include<iostream>
+#include<iostream>
 using namespace std;
+
+double
