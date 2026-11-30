@@ -12,5 +12,8 @@
 using namespace std;
 
 double average(int a[],int n){
-    
+    double total;
+    for(int i = 0;i<n;i++){
+        total
+    }
 }
