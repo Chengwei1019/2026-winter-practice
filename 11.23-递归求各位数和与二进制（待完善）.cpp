@@ -39,4 +39,6 @@ int main(){
     cin>>N;
     cout<<A1(N)<<endl;
     cout<<A2(N);
+
+    return 0;
 }
