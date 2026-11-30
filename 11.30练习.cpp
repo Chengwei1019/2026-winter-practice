@@ -50,6 +50,8 @@ int main(){
         cin>>a[i];
     }
     cout<<fixed<<setprecision(1)<<average(a[],n)<<endl;
-    
+    cout.unsetf(ios::fixed);
+    cout << setprecision(6);
+    cout<<countpass(a[])
 
 }
