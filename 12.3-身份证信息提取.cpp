@@ -11,4 +11,8 @@
 第 3 行输出到 2026 年 9 月 1 日为止的周岁年龄（非负整数）。*/
 #include<iostream>
 #include<string>
-using namespace std
+using namespace std;
+int main(){
+    string identity;
+    cin>>identity;
+}
