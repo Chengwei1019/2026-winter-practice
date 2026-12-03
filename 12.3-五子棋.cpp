@@ -27,5 +27,7 @@ int main(){
             cin>>a[i][j];
         }
     }
-    if()
+    for(int i = 1;i<n;i++){
+        
+    }
 }
