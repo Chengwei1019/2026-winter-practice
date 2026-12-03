@@ -24,7 +24,7 @@ int main(){
     for(int i = 0;i<N;i++){
         if(X==a[i]||X==a[N-i]){
             cout<<"YES"<<endl;
-        }else if(){
+        }else if(X<a[i]&&X>){
 
         }
     }
