@@ -16,11 +16,11 @@ int main(){
     }
     int X;
     cin>>X;
-    int left = a[0];
-    int right = a[N-1];
+    int left = 0;
+    int right = N-1;
     int mid;
     while(left != right){
-    mid = (a[0] + a[N-1]) /2;
+    
     if(X == mid){
        return 0;    
     }else if(X > mid){
