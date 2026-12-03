@@ -23,5 +23,7 @@ int main(){
    for(int i = 0;i<n-m;i++){
     a[i+m] = a[i];
    }
-   for()
+   for(int i = 0;i<m;i++){
+    a[i] = b[i];
+   }
 }
