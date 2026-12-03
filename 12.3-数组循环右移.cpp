@@ -25,3 +25,10 @@ int ttt(int n,int k){
     a[i] = b[i];
    }
 }
+
+int main(){
+    int n,k;
+    cin>>n>>k;
+    ttt(n,k);
+    
+}
