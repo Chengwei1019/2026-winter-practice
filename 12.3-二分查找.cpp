@@ -18,8 +18,10 @@ int main(){
     int right = a[N-1];
     while(left != right){
     int mid = (a[0] + a[N-1]) /2;
-    if(X = mid){
-        cout<<"Y"
+    if(X == mid){
+        cout<<"YES"<<endl;
+    }else if(X > mid){
+        
     }
     }
 
