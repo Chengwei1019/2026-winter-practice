@@ -14,18 +14,19 @@ int main(){
     for(int i = 0;i<N;i++){
         cin>>a[i];
     }
+    int b[1] = 0;
 
     int X;
     cin>>X;
     if(X>a[0]||X<a[N]){
-        cout<<"NO"<<endl;
+        
     }
 
     for(int i = 0;i<N;i++){
         if(X==a[i]||X==a[N-i]){
             
         }else if(X<a[i]&&X>a[i+1]){
-            cout<<"NO"<<endl;
+            
         }
     }
 }
