@@ -19,10 +19,12 @@ int main(){
 
     }
     int max = a[0];
-    for(int i = 0;i<1000;i++){
+    int max_number = 0;
+    for(int i = 1;i<1000;i++){
         if(a[i] > max){
             max = a[i];
+            max_number = 9
         }
-        
+
     }
 }
