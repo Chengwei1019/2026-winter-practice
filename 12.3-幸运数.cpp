@@ -17,5 +17,8 @@ bool isLucky(long long n){
         }
     }
     int last;
-    last = 
+    last = n % 10;
+    if(last == 4||last == 7){
+        return 1;
+    }
 }
