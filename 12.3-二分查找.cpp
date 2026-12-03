@@ -21,7 +21,7 @@ int main(){
     while(left != right){
     int mid = (a[0] + a[N-1]) /2;
     if(X == mid){
-        cout<<"YES"<<endl;
+       return 0;    
     }else if(X > mid){
         right = mid;
     }else if(X < mid){
@@ -29,8 +29,8 @@ int main(){
     }
 
     if(X != mid){
-        cout<<
-    }
+        cout<<"YES"<<endl;
+    }lese
     }
 
 }
