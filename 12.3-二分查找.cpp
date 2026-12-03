@@ -11,5 +11,7 @@ using namespace std;
 int main(){
     long long N;
     int a[10^5] = {};
-    for
+    for(int i = 0;i<n;i++){
+        
+    }
 }
