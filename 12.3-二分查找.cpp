@@ -9,5 +9,6 @@ YES或NO*/
 #include<iostream>
 using namespace std;
 int main(){
+    long long N;
     
 }
