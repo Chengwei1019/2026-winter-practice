@@ -16,6 +16,7 @@ int main(){
     }
     int left = a[0];
     int right = a[N-1];
-    int mid = 
+    int mid = (a[0] + a[N-1]) /2;
+    if
 
 }
