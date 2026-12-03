@@ -18,7 +18,7 @@ int main(){
    int m = k%n;
    int b[100] = {}:
    for(int i = 0;i<m;i++){
-    b[i] = a[n-m+1+i];
+    b[i] = a[n-m+i];
    }
-   for(int i = 0;)
+   for(int i = 0;i<)
 }
