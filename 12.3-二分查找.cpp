@@ -28,9 +28,11 @@ int main(){
         left = mid;
     }
 
-    if(X != mid){
+    if(X == mid){
         cout<<"YES"<<endl;
-    }lese
+    }else if(X != mid){
+        cout<<"NO"<<endl;
+    }
     }
 
 }
