@@ -9,3 +9,6 @@
 第 1 行输出出生日期，格式为 yyyy-mm-dd（月、日均为两位）；
 第 2 行输出性别：male 或 female；
 第 3 行输出到 2026 年 9 月 1 日为止的周岁年龄（非负整数）。*/
+#include<iostream>
+#include<string>
+using namespace std
