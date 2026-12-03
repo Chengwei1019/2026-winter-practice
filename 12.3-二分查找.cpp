@@ -23,13 +23,13 @@ int main(){
     if((right - left)%2 == 0){
         mid = (left + right)/2;
     }else if((right - left)%2 != 0){
-        mid = 
+        mid = (left + right -1)/2;
     }
-    if(X == mid){
+    if(X == a[mid]){
        return 0;    
-    }else if(X > mid){
+    }else if(X > a[mid]){
         right = mid;
-    }else if(X < mid){
+    }else if(X < a[mid]){
         left = mid;
     }
 
