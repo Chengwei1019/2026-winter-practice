@@ -6,39 +6,42 @@
 第三行，整数X。
 输出描述
 YES或NO*/
-#include<iostream>
+#include <iostream>
 using namespace std;
-int main(){
-    long long N;
-    int a[100005] = {};
-    for(int i = 0;i<N;i++){
-        cin>>a[i];
-    }
-    int X;
-    cin>>X;
-    int left = 0;
-    int right = N-1;
-    int mid;
-    while(left != right){
-    if((right - left)%2 == 0){
-        mid = (left + right)/2;
-    }else if((right - left)%2 != 0){
-        mid = (left + right -1)/2;
-    }
-    if(X == a[mid]){
-       return 0;    
-    }else if(X > a[mid]){
-        right = mid;
-    }else if(X < a[mid]){
-        left = mid;
-    }
-    }
-    
-    if(X == mid){
-        cout<<"YES"<<endl;
-    }else if(X != mid){
-        cout<<"NO"<<endl;
-    }
-    
+int main()
+{
+    int n;
+    cin >> n;
 
+    int a[100005] = {};
+    for (int i = 0; i < n; i++) {
+        cin >> a[i];
+    }
+
+    int x;
+    cin >> x;
+
+    int left = 0;
+    int right = n - 1;
+    bool found = false;
+
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+
+        if (a[mid] == x) {
+            found = true;
+            break;
+        } else if (x > a[mid]) {
+            right = mid - 1;      // 降序：x 更大，目标在左半边
+        } else {
+            left = mid + 1;       // 降序：x 更小，目标在右半边
+        }
+    }
+
+    if (found)
+        cout << "YES" << endl;
+    else
+        cout << "NO" << endl;
+
+    return 0;
 }
