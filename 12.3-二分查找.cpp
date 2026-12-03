@@ -27,5 +27,11 @@ int main(){
             b[0] = 1;
         }
     }
+    if(b[0] == 0){
+        cout<<"NO"<<endl;
+
+    }else if(b[0] == 1){
+        cout<<"YES"
+    }
 
 }
