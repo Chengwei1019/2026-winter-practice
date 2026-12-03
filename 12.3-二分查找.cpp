@@ -20,7 +20,9 @@ int main(){
     int right = N-1;
     int mid;
     while(left != right){
-    if((right - left)%2 == 0)
+    if((right - left)%2 == 0){
+        mid = left + right)
+    }
     if(X == mid){
        return 0;    
     }else if(X > mid){
