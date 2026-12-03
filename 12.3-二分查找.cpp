@@ -23,7 +23,9 @@ int main(){
     if(X == mid){
         cout<<"YES"<<endl;
     }else if(X > mid){
-
+        right = mid;
+    }else if(X < mid){
+        left = mid;
     }
     }
 
