@@ -72,6 +72,11 @@ int main(){
         cout<<"None"<<endl;
     }else if(b[0] == 0&&b[1] == 1){
         cout<<"White"<<endl;
-    }else if(b[0] == 1)
+    }else if(b[0] == 1&&b[1] == 0){
+        cout<<"Black"<<endl;
+    }else if(b[0] == 1&&b[1] == 1){
+        cout<<"Both"<<endl;
+        
+    }
 
 }
