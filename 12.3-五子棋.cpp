@@ -16,3 +16,8 @@
 接下来 n 行，每行一个长度为 m 的字符串，只含 B、W、.。
 输出描述
 输出一行：Black、White、Both、None 四者之一。*/
+#include<iostream>
+using namespace std;
+int main(){
+    
+}
