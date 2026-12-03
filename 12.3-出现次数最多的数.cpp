@@ -12,10 +12,12 @@ int main(){
     int a[1000] = {};
     int n;
     cin>>n;
-    for(int i = 0;i<n;i++){
+    for(int i = 1;i<=n;i++){
         int b;
-        cin>>a;
-        a[a]
+        cin>>b;
+        a[b]++;
 
     }
+    int max = a[0];
+    for(int i = 0;i<n)
 }
