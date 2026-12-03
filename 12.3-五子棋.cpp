@@ -70,6 +70,8 @@ int main(){
 
     if(b[0] == 0&&b[1] == 0){
         cout<<"None"<<endl;
-    }else if()
+    }else if(b[0] == 0&&b[1] == 1){
+        cout<<"White"<<endl;
+    }else if(b[0] == 1)
 
 }
