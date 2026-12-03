@@ -19,7 +19,11 @@ int main(){
     for(int i = 1;i<=n;i++){
         for(int m = 0;m<=n-i-1;m++){
             int j = m+i;
-            for
+            while(m<=j){
+                int sum = 0;
+                sum += a[m];
+                
+            }
         }
     }
 }
