@@ -28,6 +28,7 @@ int ttt(int n,int k){
 
 int main(){
     int n,k;
+    int a[100] = {};
     cin>>n>>k;
     ttt(n,k);
     for(int i = 0;i<n;i++){
