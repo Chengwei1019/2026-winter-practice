@@ -10,5 +10,6 @@ YES或NO*/
 using namespace std;
 int main(){
     long long N;
-    
+    int a[10^5] = {};
+    for
 }
