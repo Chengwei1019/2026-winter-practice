@@ -35,8 +35,11 @@ int main(){
                 for(int z = 1;z<=4;z++){
                     if(a[i+z][j] == 'B'){
                         sum++;
-                        
-                    }else if(a[i][j+z] != 'B'){
+                    }if(sum == 4)
+                    
+                    
+                    
+                    else if(a[i][j+z] != 'B'){
                         b[0] = 0;
                     }else if(a[i+z][j+z] != 'B'){
                         b[0] = 0;
