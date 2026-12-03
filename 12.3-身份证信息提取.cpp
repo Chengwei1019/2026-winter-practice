@@ -30,7 +30,9 @@ int main(){
         cout<<"male"<<endl;
     }
     int old;
-    if(month>=9&&)=2026 - year - 1;
+    if(month>9||(month = 9&&day > 1)){
+        
+    }=2026 - year - 1;
     cout<<old;
 }
 
