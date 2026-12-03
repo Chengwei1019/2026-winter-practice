@@ -20,5 +20,7 @@ int main(){
    for(int i = 0;i<m;i++){
     b[i] = a[n-m+i];
    }
-   for(int i = 0;i<)
+   for(int i = 0;i<n-m;i++){
+    a[i+m
+   }
 }
