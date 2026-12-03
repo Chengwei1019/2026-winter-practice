@@ -31,7 +31,10 @@ int main(){
     int c[50][50] = {};
     for(int i = 0;i<n;i++){
         for(int k = 0;k<p;k++){
-          for(int )
+          for(int z = 0;z<m;z++){
+            int sum = 0;
+            sum +=
+          }
         }
     }
 }
