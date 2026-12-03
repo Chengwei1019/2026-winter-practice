@@ -21,10 +21,11 @@ int main(){
     cout<<m1<<"-"<<m2<<"-"<<m3<<endl;
     string gender = identity.substr(16,1);
     int year = stoi(m1);
+    int month = stoi(m2)
     int g = stoi(gender);
     if(g /2 == 0){
         cout<<"female"<<endl;
-    }else{
+    }else if(g / 2!= 0){
         cout<<"male"<<endl;
     }
     int old =2026 - year - 1;
