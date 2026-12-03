@@ -37,5 +37,7 @@ int main(){
         }
     }
 
-    for(int i = 1;i<=p;)
+    for(int i = 1;i<=p;i++){
+        cout
+    }
 }
