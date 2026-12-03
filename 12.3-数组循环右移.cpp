@@ -19,7 +19,7 @@ void ttt(int n,int k){
     b[i] = a[n-m+i];
    }
    for(int i = 0;i<n-m;i++){
-    a[i+m] = a[i];
+    a[                       /*a[i+m] = a[i];*/
    }
    for(int i = 0;i<m;i++){
     a[i] = b[i];
