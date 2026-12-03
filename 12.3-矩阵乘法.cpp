@@ -27,4 +27,7 @@ int main(){
             cin>>b[i][k];
         }
     }
+
+    int c[50][50] = {};
+    for(int i = 1;)
 }
