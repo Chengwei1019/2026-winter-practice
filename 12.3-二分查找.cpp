@@ -17,7 +17,7 @@ int main(){
 
     int X;
     cin>>X;
-    if(X>a[i]||X<a[N-i]){
+    if(X>a[0]||X<a[N]){
         cout<<"NO"<<endl;
     }
 
@@ -25,6 +25,7 @@ int main(){
         if(X==a[i]||X==a[N-i]){
             cout<<"YES"<<endl;
         }else if(X<a[i]||X>a[N-i]){
+            
         }
     }
 }
