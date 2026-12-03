@@ -9,6 +9,8 @@ bool isLucky(long long n){
     int temp;
     while(n/10 != 0){
         temp = n % 10;
-        if(temp = )
+        if(temp != 4&&temp != 7){
+            return 0;
+        }
     }
 }
