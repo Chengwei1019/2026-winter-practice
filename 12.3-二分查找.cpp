@@ -16,8 +16,11 @@ int main(){
     }
     int left = a[0];
     int right = a[N-1];
-    while()
+    while(left != right){
     int mid = (a[0] + a[N-1]) /2;
-    
+    if(X = mid){
+        cout<<"Y"
+    }
+    }
 
 }
