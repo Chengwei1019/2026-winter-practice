@@ -18,8 +18,9 @@ int main(){
     cin>>X;
     int left = a[0];
     int right = a[N-1];
+    int mid;
     while(left != right){
-    int mid = (a[0] + a[N-1]) /2;
+    mid = (a[0] + a[N-1]) /2;
     if(X == mid){
        return 0;    
     }else if(X > mid){
