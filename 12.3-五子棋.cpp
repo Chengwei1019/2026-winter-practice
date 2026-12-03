@@ -23,6 +23,9 @@ int main(){
     cin>>n>>m;
     int a[15][15] = {};
     for(int i = 0;i<n;i++){
-        for
+        for(int j = 0;j<m;j++){
+            cin>>a[i][j];
+        }
     }
+    
 }
