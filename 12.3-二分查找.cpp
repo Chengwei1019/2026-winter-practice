@@ -10,7 +10,7 @@ YES或NO*/
 using namespace std;
 int main(){
     long long N;
-    int a[10^5] = {};
+    int a[100005] = {};
     for(int i = 0;i<N;i++){
         cin>>a[i];
     }
@@ -18,7 +18,7 @@ int main(){
 
     int X;
     cin>>X;
-    if(X>a[0]||X<a[N]){
+    if(X>a[0]||X<a[N-1]){
         b[0] = 0;
     }
 
