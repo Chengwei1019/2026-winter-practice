@@ -52,7 +52,7 @@ int main()
         for (int j = i; j < n; j++) {
             sum += a[j];
             if (sum > ans) {
-                ans = sum;    这里对
+                ans = sum;    这里对最大值的判定放在了循环里面，边加边判定就不需要判断加到第几位了。
             }
         }
     }
