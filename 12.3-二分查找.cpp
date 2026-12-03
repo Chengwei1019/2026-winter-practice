@@ -12,6 +12,10 @@ int main(){
     long long N;
     int a[100005] = {};
     for(int i = 0;i<N;i++){
-        cin>>a[]
+        cin>>a[i];
     }
+    int left = a[0];
+    int right = a[N-1];
+    int mid = 
+
 }
