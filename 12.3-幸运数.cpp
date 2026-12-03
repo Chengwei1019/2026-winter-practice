@@ -12,5 +12,6 @@ bool isLucky(long long n){
         if(temp != 4&&temp != 7){
             return 0;
         }
+        else if(temp = 4||temp == 7)
     }
 }
