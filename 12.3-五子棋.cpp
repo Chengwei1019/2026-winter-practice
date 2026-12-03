@@ -31,7 +31,9 @@ int main(){
         for(int j = 0;j<m;j++){
             if(a[i][j] == 'B'){
                 for(int z = 1;z<=4;z++){
-                    if(a[i+z][j] != 'B')
+                    if(a[i+z][j] != 'B'){
+                        return o;
+                    }else if(a[i][j+z] != )
                 }
             }
         }
