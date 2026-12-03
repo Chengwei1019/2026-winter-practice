@@ -31,8 +31,8 @@ int main(){
     }
     int old;
     if(month>9||(month = 9&&day > 1)){
-        
-    }=2026 - year - 1;
+       old = 2026 - year -1;
+    }else if(month<9||(month == 9&&day))
     cout<<old;
 }
 
