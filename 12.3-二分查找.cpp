@@ -14,7 +14,7 @@ int main(){
     for(int i = 0;i<N;i++){
         cin>>a[i];
     }
-    int b[1] = 0;
+    int b[1] = {};
 
     int X;
     cin>>X;
