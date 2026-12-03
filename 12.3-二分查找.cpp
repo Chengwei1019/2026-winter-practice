@@ -32,9 +32,9 @@ int main()
             found = true;
             break;
         } else if (x > a[mid]) {
-            right = mid - 1;      // 降序：x 更大，目标在左半边
+            right = mid - 1;      
         } else {
-            left = mid + 1;       // 降序：x 更小，目标在右半边
+            left = mid + 1;      
         }
     }
 
