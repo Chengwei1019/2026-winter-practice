@@ -47,4 +47,25 @@ int main(){
             }
         }
     }
+
+    for(int i = 0;i<n;i++){
+        for(int j = 0;j<m;j++){
+            if(a[i][j] == ''){
+                for(int z = 1;z<=4;z++){
+                    if(a[i+z][j] != 'B'){
+                        b[0] = 0;
+                    }else if(a[i][j+z] != 'B'){
+                        b[0] = 0;
+                    }else if(a[i+z][j+z] != 'B'){
+                        b[0] = 0;
+                    }else if(a[i-z][j+z] != 'B'){
+                        b[0] = 0;
+                    }else{
+                        b[0] = 1;
+                    }
+                }
+            }
+        }
+    }
+
 }
