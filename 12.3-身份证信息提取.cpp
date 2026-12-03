@@ -25,4 +25,5 @@ int main(){
     }else{
         cout<<"male"<<endl;
     }
+    int old = 
 }
