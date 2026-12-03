@@ -14,6 +14,8 @@ int main(){
     for(int i = 0;i<N;i++){
         cin>>a[i];
     }
+    int X;
+    cin>>X;
     int left = a[0];
     int right = a[N-1];
     while(left != right){
@@ -21,7 +23,7 @@ int main(){
     if(X == mid){
         cout<<"YES"<<endl;
     }else if(X > mid){
-        
+
     }
     }
 
