@@ -19,5 +19,6 @@ int main(){
     string m2 = identity.substr(10,2);
     string m3 = identity.substr(12,2);
     cout<<m1<<"-"<<m2<<"-"<<m3<<endl;
-    string gender = identity.substr(14)
+    string gender = identity.substr(16,1);
+    if((int)gender )
 }
