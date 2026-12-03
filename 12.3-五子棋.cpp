@@ -35,7 +35,8 @@ int main(){
                 for(int z = 1;z<=4;z++){
                     if(a[i+z][j] == 'B'){
                         sum++;
-                    }if(sum == 4){
+                    }
+                    if(sum == 4){
                         b[0] = 1;
                     }
                 }
