@@ -7,7 +7,7 @@
 **输出描述**：一行，右移后的 `n` 个整数，相邻数字之间用一个空格隔开。*/
 #include<iostream>
 using namespace std;
-int ttt(int n,int k){
+void ttt(int n,int k){
    int a[100] = {};
    for(int i = 0;i<n;i++){
     cin>>a[i];

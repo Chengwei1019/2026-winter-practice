@@ -16,6 +16,7 @@ bool isLucky(long long n){
             n = n/10;
         }
     }
+    return 1;
 }
 
 int main(){
