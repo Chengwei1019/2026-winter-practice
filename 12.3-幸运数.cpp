@@ -22,7 +22,7 @@ int main(){
     long long n;
     cin>>n;
 
-    if(bool ){
+    if(isLucky(n)){
         cout<<"Yes"<<endl;
     }else{
         cout<<"No"<<endl;
