@@ -19,8 +19,8 @@ int main(){
     for(int i = 1;i<=n;i++){
         for(int m = 0;m<=n-i-1;m++){
             int j = m+i;
+            int sum = 0;
             while(m<=j){
-                int sum = 0;
                 sum += a[m];
                 m++;
             }
@@ -29,4 +29,5 @@ int main(){
             }
         }
     }
+    return 0;
 }
