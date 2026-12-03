@@ -39,7 +39,9 @@ int main(){
                     }else if(a[i+z][j+z] != 'B'){
                         b[0] = 0;
                     }else if(a[i-z][j+z] != 'B'){
-                        
+                        b[0] = 0;
+                    }else{
+                        b[0] = 1;
                     }
                 }
             }
