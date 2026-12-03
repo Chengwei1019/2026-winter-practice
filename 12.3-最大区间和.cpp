@@ -16,7 +16,7 @@ int main(){
         cin>>a[i];
     }
     int max = a[0];
-    for(int i = 1;i<=n;i++){
+    for(int i = 0;i<=n;i++){
         for(int m = 0;m<=n-i-1;m++){
             int j = m+i;
             int sum = 0;
