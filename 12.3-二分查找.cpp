@@ -19,14 +19,14 @@ int main(){
     int X;
     cin>>X;
     if(X>a[0]||X<a[N]){
-        
+        b[0] = 0;
     }
 
     for(int i = 0;i<N;i++){
         if(X==a[i]||X==a[N-i]){
-            
+            b[0] = 0;
         }else if(X<a[i]&&X>a[i+1]){
-            
+            b[0] = 0;
         }
     }
 }
