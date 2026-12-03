@@ -41,5 +41,7 @@ int main(){
         for(int k = 0;k<p;k++){
             cout<<c[i][k]<<" ";
         }
+        cout<<endl;
     }
+    return 0;
 }
