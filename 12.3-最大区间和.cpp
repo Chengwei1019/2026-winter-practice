@@ -22,7 +22,10 @@ int main(){
             while(m<=j){
                 int sum = 0;
                 sum += a[m];
-                
+                m++;
+            }
+            if(sum>max){
+                max = sum;
             }
         }
     }
