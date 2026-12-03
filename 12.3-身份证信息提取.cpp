@@ -17,5 +17,5 @@ int main(){
     cin>>identity;
     string m1 = identity.substr(6,4);
     string m2 = identity.substr(10,2);
-    string 
+    string m3 = identity.substr()
 }
