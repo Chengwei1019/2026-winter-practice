@@ -6,3 +6,8 @@
 第二行n个整数。
 输出描述
 输出一行两个整数：出现次数最多的数，以及它的次数，中间用一个空格隔开*/
+#include<iostream>
+using namespace std;
+int main(){
+    
+}
