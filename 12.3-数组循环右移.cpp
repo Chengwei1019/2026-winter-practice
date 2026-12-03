@@ -16,4 +16,6 @@ int main(){
    } 
 
    int m = k%n;
+   int b[100] = {}:
+   for(int i = )
 }
