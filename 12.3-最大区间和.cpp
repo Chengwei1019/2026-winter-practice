@@ -16,5 +16,7 @@ int main(){
         cin>>a[i];
     }
     int max = a[0];
-    for
+    for(int i = 1;i<=n;i++){
+
+    }
 }
