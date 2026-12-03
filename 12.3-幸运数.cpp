@@ -16,4 +16,6 @@ bool isLucky(long long n){
             n = n/10;
         }
     }
+    int last;
+    last = 
 }
