@@ -31,4 +31,4 @@ int main(){
     cout<<old;
 }
 
-/*用stoi（）将string转成*/
+/*用stoi（）将string转成int整型。*/
