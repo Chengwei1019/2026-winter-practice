@@ -28,4 +28,5 @@ int main(){
 
     }
     cout<<max_number<<" "<<max;
+    return 0;
 }
