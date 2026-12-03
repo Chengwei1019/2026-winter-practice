@@ -25,12 +25,11 @@ void ttt(int a[],int n,int k){
 
 int main(){
     int n,k;
-    int a[100] = {};
-   for(int i = 0;i<n;i++){
-    cin>>a[i];
-   } 
-    int a[100] = {};
     cin>>n>>k;
+    int a[100] = {};
+    for(int i = 0;i<n;i++){
+    cin>>a[i];
+    } 
     ttt(a,n,k);
     for(int i = 0;i<n;i++){
         cout<<a[i]<<" ";
