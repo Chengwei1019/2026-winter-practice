@@ -10,6 +10,8 @@ YES或NO*/
 using namespace std;
 int main(){
     long long N;
-    cin>>N;
-    
+    int a[100005] = {};
+    for(int i = 0;i<N;i++){
+        cin>>a[]
+    }
 }
