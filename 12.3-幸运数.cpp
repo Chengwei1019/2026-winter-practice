@@ -6,5 +6,7 @@
 #include<iostream>
 using namspace std;
 bool isLucky(long long n){
-    
+    while(n/10 == 0){
+        
+    }
 }
