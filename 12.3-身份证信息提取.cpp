@@ -25,5 +25,6 @@ int main(){
     }else{
         cout<<"male"<<endl;
     }
-    int old = (int)gender
+    int old =2026 - (int)gender + 1;
+    cout<<
 }
