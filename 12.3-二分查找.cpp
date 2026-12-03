@@ -17,5 +17,7 @@ int main(){
 
     int X;
     cin>>X;
-    for(int i = 0;i<N;i++)
+    for(int i = 0;i<N;i++){
+        if(X=a[])
+    }
 }
