@@ -29,9 +29,9 @@ int main(){
     }
     for(int i = 0;i<n;i++){
         for(int j = 0;j<m;j++){
-            if(a[i][j] = 'B'){
+            if(a[i][j] == 'B'){
                 for(int z = 1;z<=4;z++){
-                    if()
+                    if(a[i+z][j] != 'B')
                 }
             }
         }
