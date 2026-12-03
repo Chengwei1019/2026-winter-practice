@@ -15,5 +15,6 @@ using namespace std;
 int main(){
     string identity;
     cin>>identity;
-    string m1 = identity.substr(6,1)
+    string m1 = identity.substr(6,4);
+    string m2 = idemtity
 }
