@@ -17,6 +17,9 @@ int main(){
     }
     int max = a[0];
     for(int i = 1;i<=n;i++){
-        for(int m = 1;m<=n-i)
+        for(int m = 0;m<=n-i-1;m++){
+            int j = m+i;
+            for
+        }
     }
 }
