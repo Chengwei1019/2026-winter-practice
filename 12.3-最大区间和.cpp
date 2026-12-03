@@ -22,7 +22,6 @@ int main(){
             int sum = 0;
             for(int v = m;v<=j;v++){
                 sum += a[v];
-                v++;
             }
             if(sum>max){
                 max = sum;
