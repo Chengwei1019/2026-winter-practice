@@ -9,7 +9,7 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int a[1000] = {};
+    int a[1001] = {};
     int n;
     cin>>n;
     for(int i = 1;i<=n;i++){
@@ -20,7 +20,7 @@ int main(){
     }
     int max = a[0];
     int max_number = 0;
-    for(int i = 1;i<1000;i++){
+    for(int i = 1;i<=1000;i++){
         if(a[i] > max){
             max = a[i];
             max_number = i;
