@@ -30,5 +30,7 @@ int main(){
     int n,k;
     cin>>n>>k;
     ttt(n,k);
-    
+    for(int i = 0;i<n;i++){
+        
+    }
 }
