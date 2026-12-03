@@ -12,6 +12,8 @@ int main(){
    cin>>n>>k;
    int a[100] = {};
    for(int i = 0;i<n;i++){
-
+    cin>>a[i];
    } 
+
+   if()
 }
