@@ -6,3 +6,6 @@
 第二行 n 个整数。
 输出描述
 输出一行一个整数，表示最大的连续区间和*/
+#include<iostream>
+using namespace std;
+int mian)
