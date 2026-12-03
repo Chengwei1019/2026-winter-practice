@@ -32,12 +32,13 @@ int main(){
     }else if(X < a[mid]){
         left = mid;
     }
-
+    }
+    
     if(X == mid){
         cout<<"YES"<<endl;
     }else if(X != mid){
         cout<<"NO"<<endl;
     }
-    }
+    
 
 }
