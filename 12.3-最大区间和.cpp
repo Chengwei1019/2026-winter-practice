@@ -20,7 +20,8 @@ int main(){
         for(int m = 0;m<=n-i-1;m++){
             int j = m+i;
             int sum = 0;
-            for(int v = m;v)
+            for(int v = m;v<=j;v++){
+                sum += a[v]
             }
             if(sum>max){
                 max = sum;
