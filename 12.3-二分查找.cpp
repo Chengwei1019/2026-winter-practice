@@ -21,8 +21,8 @@ int main(){
     int mid;
     while(left != right){
     if((right - left)%2 == 0){
-        mid = left + right)
-    }
+        mid = (left + right)/2;
+    }else if()
     if(X == mid){
        return 0;    
     }else if(X > mid){
