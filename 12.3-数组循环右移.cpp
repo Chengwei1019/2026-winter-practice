@@ -31,6 +31,6 @@ int main(){
     cin>>n>>k;
     ttt(n,k);
     for(int i = 0;i<n;i++){
-        
+        cout<<
     }
 }
