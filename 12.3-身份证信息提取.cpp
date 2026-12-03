@@ -15,5 +15,5 @@ using namespace std;
 int main(){
     string identity;
     cin>>identity;
-    
+    string m1 = s.substr()
 }
