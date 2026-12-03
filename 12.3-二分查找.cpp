@@ -31,7 +31,8 @@ int main(){
         cout<<"NO"<<endl;
 
     }else if(b[0] == 1){
-        cout<<"YES"
+        cout<<"YES"<<endl;
     }
+    return 0;
 
 }
