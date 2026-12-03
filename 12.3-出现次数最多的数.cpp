@@ -23,8 +23,9 @@ int main(){
     for(int i = 1;i<1000;i++){
         if(a[i] > max){
             max = a[i];
-            max_number = 9
+            max_number = i;
         }
 
     }
+    cout<<max_number<<" "<<max;
 }
