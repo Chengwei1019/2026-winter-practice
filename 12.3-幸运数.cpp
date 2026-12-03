@@ -4,7 +4,7 @@
 **输入描述**：一行，一个正整数 `n`（1 ≤ n ≤ 10⁹）。
 **输出描述**：一行，是幸运数输出 `Yes`，否则输出 `No`。*/
 #include<iostream>
-using namspace std;
+using namespace std;
 bool isLucky(long long n){
     int temp;
     while(n/10 != 0){
@@ -21,4 +21,8 @@ bool isLucky(long long n){
     if(last == 4||last == 7){
         return 1;
     }
+}
+
+int main(){
+    
 }
