@@ -15,5 +15,5 @@ int main(){
     cin>>a[i];
    } 
 
-   if()
+   int m = k%n;
 }
