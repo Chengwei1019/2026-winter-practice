@@ -31,3 +31,33 @@ int main(){
     cout<<max<<endl;
     return 0;
 }
+
+/*#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cin >> n;
+
+    int a[500] = {};
+    for (int i = 0; i < n; i++) {
+        cin >> a[i];
+    }
+
+    int ans = a[0];
+
+    for (int i = 0; i < n; i++) {
+        int sum = 0;
+        for (int j = i; j < n; j++) {
+            sum += a[j];
+            if (sum > ans) {
+                ans = sum;    这里对
+            }
+        }
+    }
+
+    cout << ans << endl;
+    return 0;
+}
+*/
