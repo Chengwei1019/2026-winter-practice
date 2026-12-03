@@ -76,7 +76,8 @@ int main(){
         cout<<"Black"<<endl;
     }else if(b[0] == 1&&b[1] == 1){
         cout<<"Both"<<endl;
-        
     }
+
+    return 0;
 
 }
