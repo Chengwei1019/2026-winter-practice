@@ -19,8 +19,8 @@ void ttt(int n,int k){
     b[i] = a[n-m+i];
    }
    for(int i = 0;i<n-m;i++){
-    a[n-1-i] = a[n-m-1-i];                       /*a[i+m] = a[i];*/
-   }
+    a[n-1-i] = a[n-m-1-i];                       
+}
    for(int i = 0;i<m;i++){
     a[i] = b[i];
    }
@@ -35,3 +35,4 @@ int main(){
         cout<<a[i]<<" ";
     }
 }
+                                                  
