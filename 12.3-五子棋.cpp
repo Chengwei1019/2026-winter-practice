@@ -22,6 +22,7 @@ int main(){
     int n,m;
     cin>>n>>m;
     char a[15][15] = {};
+    int b[2]
     for(int i = 0;i<n;i++){
         for(int j = 0;j<m;j++){
             cin>>a[i][j];
@@ -31,9 +32,11 @@ int main(){
         for(int j = 0;j<m;j++){
             if(a[i][j] == 'B'){
                 for(int z = 1;z<=4;z++){
-                    if(a[i+z][j] != 'B'){
-                        return o;
-                    }else if(a[i][j+z] != )
+                    if(a[i+z][j] == 'B'){
+                        return 0;
+                    }else if(a[i][j+z] != 'B'){
+                        return 0;
+                    }
                 }
             }
         }
