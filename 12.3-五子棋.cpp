@@ -72,10 +72,19 @@ int main(){
 
     for(int i = 0;i<n;i++){
         for(int j = 0;j<m;j++){
-            if(a[i][j] == 'B'){
+            if(a[i][j] == 'W'){
                 int sum = 0;
                 for(int z = 1;z<=4;z++){
-                    if(a[i+z][j] == 'B'){
+                    if(a[i+z][j] == 'W'){
+                        sum++;
+                    }  
+                    } if(sum == 4){
+                        b[1] = 1;
+                    }
+
+                    sum = 0;
+                for(int z = 1;z<=4;z++){
+                    if(a[i][j+z] == 'W'){
                         sum++;
                     }  
                     } if(sum == 4){
@@ -84,7 +93,7 @@ int main(){
 
                     sum = 0;
                 for(int z = 1;z<=4;z++){
-                    if(a[i][j+z] == 'B'){
+                    if(a[i+z][j+z] == 'W'){
                         sum++;
                     }  
                     } if(sum == 4){
@@ -93,16 +102,7 @@ int main(){
 
                     sum = 0;
                 for(int z = 1;z<=4;z++){
-                    if(a[i+z][j+z] == 'B'){
-                        sum++;
-                    }  
-                    } if(sum == 4){
-                        b[0] = 1;
-                    }
-
-                    sum = 0;
-                for(int z = 1;z<=4;z++){
-                    if(a[i-z][j+z] == 'B'){
+                    if(a[i-z][j+z] == 'W'){
                         sum++;
                     }  
                     } if(sum == 4){
