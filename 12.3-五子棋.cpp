@@ -22,7 +22,7 @@ int main(){
     int n,m;
     cin>>n>>m;
     char a[15][15] = {};
-    int b[2]
+    int b[2] = {};
     for(int i = 0;i<n;i++){
         for(int j = 0;j<m;j++){
             cin>>a[i][j];
@@ -33,9 +33,9 @@ int main(){
             if(a[i][j] == 'B'){
                 for(int z = 1;z<=4;z++){
                     if(a[i+z][j] == 'B'){
-                        return 0;
+                        b[0] = 1;
                     }else if(a[i][j+z] != 'B'){
-                        return 0;
+                        b[0] = 1;
                     }
                 }
             }
