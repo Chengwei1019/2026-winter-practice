@@ -20,5 +20,9 @@ int main(){
     string m3 = identity.substr(12,2);
     cout<<m1<<"-"<<m2<<"-"<<m3<<endl;
     string gender = identity.substr(16,1);
-    if((int)gender )
+    if((int)gender /2 == 0){
+        cout<<"female"<<endl;
+    }else{
+        cout<<"male"<<endl;
+    }
 }
