@@ -18,6 +18,6 @@ int main(){
    int m = k%n;
    int b[100] = {}:
    for(int i = 0;i<m;i++){
-    b[i] = a
+    b[i] = a[n-m]
    }
 }
