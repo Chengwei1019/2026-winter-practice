@@ -27,6 +27,10 @@ int main(){
     }else if(X < mid){
         left = mid;
     }
+
+    if(X != mid){
+        cout<<
+    }
     }
 
 }
