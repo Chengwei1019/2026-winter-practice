@@ -22,7 +22,9 @@ int main(){
     while(left != right){
     if((right - left)%2 == 0){
         mid = (left + right)/2;
-    }else if()
+    }else if((right - left)%2 != 0){
+        mid = 
+    }
     if(X == mid){
        return 0;    
     }else if(X > mid){
