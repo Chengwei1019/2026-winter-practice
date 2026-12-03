@@ -21,9 +21,11 @@ bool isLucky(long long n){
 int main(){
     long long n;
     cin>>n;
-    if(bool isLucky(n)){
+
+    if(bool ){
         cout<<"Yes"<<endl;
     }else{
         cout<<"No"<<endl;
     }
+    return 0;
 }
