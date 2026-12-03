@@ -16,11 +16,12 @@ int main(){
    } 
 
    int m = k%n;
-   int b[100] = {}:
+   int b[100] = {};
    for(int i = 0;i<m;i++){
     b[i] = a[n-m+i];
    }
    for(int i = 0;i<n-m;i++){
-    a[i+m
+    a[i+m] = a[i];
    }
+   for()
 }
