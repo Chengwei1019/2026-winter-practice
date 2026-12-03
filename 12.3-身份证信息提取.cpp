@@ -27,6 +27,8 @@ int main(){
     }else{
         cout<<"male"<<endl;
     }
-    int old =2026 - year + 1;
+    int old =2026 - year - 1;
     cout<<old;
 }
+
+/*用stoi（）将string转成*/
