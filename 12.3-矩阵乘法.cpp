@@ -29,5 +29,9 @@ int main(){
     }
 
     int c[50][50] = {};
-    for(int i = 1;)
+    for(int i = 0;i<n;i++){
+        for(int k = 0;k<p;k++){
+            c[i][k] = 
+        }
+    }
 }
