@@ -10,5 +10,6 @@ YES或NO*/
 using namespace std;
 int main(){
     long long N;
-    cin>>N
+    cin>>N;
+    
 }
