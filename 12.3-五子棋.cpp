@@ -32,11 +32,11 @@ int main(){
         for(int j = 0;j<m;j++){
             if(a[i][j] == 'B'){
                 for(int z = 1;z<=4;z++){
-                    if(a[i+z][j] == 'B'){
-                        b[0] = 1;
+                    if(a[i+z][j] != 'B'){
+                        b[0] = 0;
                     }else if(a[i][j+z] != 'B'){
-                        b[0] = 1;
-                    }
+                        b[0] = 0;
+                    }else if(a[])
                 }
             }
         }
