@@ -26,15 +26,14 @@ int main(){
     int g = stoi(gender);
     if(g % 2 == 0){
         cout<<"female"<<endl;
-    }else if(g % 2!= 0){
+    }else if(g % 2 != 0){
         cout<<"male"<<endl;
     }
     int old;
     if(month>9||(month == 9&&day > 1)){
        old = 2026 - year -1;
     }else if(month<9||(month == 9&&day == 1)){
-        old = 2026 - year
-    }
+        old = 2026 - year;
     cout<<old;
 }
 
