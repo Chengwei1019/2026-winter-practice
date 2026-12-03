@@ -9,30 +9,5 @@ YES或NO*/
 #include<iostream>
 using namespace std;
 int main(){
-    long long N;
-    int a[100005] = {};
-    for(int i = 0;i<N;i++){
-        cin>>a[i];
-    }
-    int b[1] = {};
-
-    int X;
-    cin>>X;
-    if(X>a[0]||X<a[N-1]){
-        b[0] = 0;
-    }
-
-    for(int i = 0;i<N;i++){
-        if(X==a[i]||X==a[N-i]){
-            b[0] = 1;
-        }
-    }
-    if(b[0] == 0){
-        cout<<"NO"<<endl;
-
-    }else if(b[0] == 1){
-        cout<<"YES"<<endl;
-    }
-    return 0;
-
+    
 }
