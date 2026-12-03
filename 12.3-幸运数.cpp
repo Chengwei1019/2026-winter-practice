@@ -7,7 +7,7 @@
 using namespace std;
 bool isLucky(long long n){
     int temp;
-    while(n/10 != 0){
+    while(n>0){
         temp = n % 10;
         if(temp != 4&&temp != 7){
             return 0;
@@ -15,11 +15,6 @@ bool isLucky(long long n){
         else if(temp == 4||temp == 7){
             n = n/10;
         }
-    }
-    int last;
-    last = n % 10;
-    if(last == 4||last == 7){
-        return 1;
     }
 }
 
