@@ -8,4 +8,8 @@
 输出一行一个整数，表示最大的连续区间和*/
 #include<iostream>
 using namespace std;
-int mian)
+int main(){
+    int n;
+    cin>>n;
+    
+}
