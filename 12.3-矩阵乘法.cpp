@@ -33,7 +33,8 @@ int main(){
         for(int k = 0;k<p;k++){
           for(int z = 0;z<m;z++){
             int sum = 0;
-            sum += a[i+1][z]*b[z][k+1]
+            c[i][k] += a[i][z]*b[z][k];
+
           }
         }
     }
