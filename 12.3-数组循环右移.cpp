@@ -5,3 +5,8 @@
 - 第一行：两个整数 `n` 和 `k`（1 ≤ n ≤ 100，0 ≤ k ≤ 1000）
 - 第二行：`n` 个整数
 **输出描述**：一行，右移后的 `n` 个整数，相邻数字之间用一个空格隔开。*/
+#include<iostream>
+using namespace std;
+int main(){
+    
+}
