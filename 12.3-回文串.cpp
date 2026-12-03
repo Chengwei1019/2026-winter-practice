@@ -5,3 +5,28 @@
 输入包含多个测试实例，输入数据的第一行是一个正整数,表示测试实例的个数。后面紧跟着是个不包含空格的字符串。
 输出描述
 如果一个字符串是回文串，则输出""，否则输出"".*/
+#include <iostream>
+#include <string>
+using namespace std;
+
+bool isPalindrome(string s) {
+    int len = s.length();
+    for (int i = 0; i < len / 2; i++) {
+        if (s[i] != s[len - 1 - i]) {
+            return false;
+        }
+    }
+    return true;
+}
+
+int main() {
+    int n;
+    cin >> n;
+    for (int k = 0; k < n; k++) {
+        string s;
+        cin >> s;
+        if (isPalindrome(s)) cout << "yes" << endl;
+        else cout << "no" << endl;
+    }
+    return 0;
+}
